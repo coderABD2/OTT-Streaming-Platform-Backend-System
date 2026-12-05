@@ -148,3 +148,10 @@ It demonstrates how SQL queries, joins, subqueries, stored procedures, functions
 views can be used to manage an OTT streaming platform database efficiently.
 
 ---
+<img width="642" height="503" alt="Screenshot 2026-12-03 121640" src="https://github.com/user-attachments/assets/a561a92b-6e0d-462d-b45d-9919df02b83b" />
+<img width="1042" height="317" alt="Screenshot 2026-12-03 121348" src="https://github.com/user-attachments/assets/ac99c726-c67a-4fac-9551-575bf334d657" />
+<img width="551" height="506" alt="Screenshot 2026-12-03 121108" src="https://github.com/user-attachments/assets/70c80368-043a-4a52-a7ea-54ce4105f4fc" />
+<img width="692" height="373" alt="Screenshot 2026-12-03 120932" src="https://github.com/user-attachments/assets/02ccda08-1ece-4e71-8b03-3843bf6cf586" />
+<img width="983" height="305" alt="Screenshot 2026-12-03 121842" src="https://github.com/user-attachments/assets/b7dca9c9-4787-4a04-b1c5-3cf388173205" />
+<img width="980" height="392" alt="Screenshot 2026-12-03 121815" src="https://github.com/user-attachments/assets/0909b8bd-726d-443e-bf4b-02ee3476a0c2" />
+<img width="330" height="427" alt="Screenshot 2026-12-03 121743" src="https://github.com/user-attachments/assets/8a1ae9b0-b5dd-4014-b686-681bd9151eaf" />
